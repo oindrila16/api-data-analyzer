@@ -1,0 +1,20 @@
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit secrets (CRITICAL: Do not upload credentials)
+.streamlit/secrets.toml
+
+# SQLite Database
+*.db
+data.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
